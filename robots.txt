@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://orangecat-ok.replit.app/sitemap.xml
+Sitemap: https://oliviakao216.github.io/OrangeCat-ok/sitemap.xml
